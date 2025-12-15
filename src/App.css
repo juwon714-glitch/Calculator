@@ -1,38 +1,149 @@
-.App {
-  text-align: center;
-}
+ /* center whole calculator */
+ .calculator-container {
+     width: 100%;
+     max-width: 320px;
+     margin: 50px auto;
+     background: #222;
+     padding: 20px;
+     border-radius: 15px;
+     box-shadow: 0 0 15px rgba(0,0,0,0.4);
+ }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+ .display {
+    padding: 20px;
+    background: #000;
+    color: #0f0;
+    font-size: 2rem;
+    border-radius: 10px;
+    text-align: right;
+    margin-bottom: 20px;
+    word-wrap: break-word;
+    overflow-x: auto;
+    scrollbar-width: none;
+ }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+ .display::-webkit-scrollbar {
+   display: none;
+ }
+
+ .history {
+   padding: 20px;
+    font-size: 1.2rem;
+    background: #444;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    transition: 0.2s;
+    gap: 12px;
+ }
+ .buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+ }
+
+ .btn {
+    padding: 20px;
+    font-size: 1.2rem;
+    background: #444;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    transition: 0.2s;
+ }
+
+ .btn:hover{
+    background: #666;
+ }
+
+ .operator {
+    background: #ff9500;
+ }
+
+ .operator:hover  {
+  background: #e58900;
+ }
+
+ .equals {
+    background: #28a745;
+    
+ }
+
+ .equals:hover {
+    background: #218838;
+ }
+
+
+ .del {
+   background: #6c757d;
+ }
+
+  .del:hover {
+   background: #5a6268;
   }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
+ .clear {
+    background: #dc3545;
+ }
 
-.App-link {
-  color: #61dafb;
-}
+ .clear:hover {
+    background: #c82333;
+ }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+ .zero{
+    grid-column: span 2;
+ }
+
+ /* center whole calculator */
+ .calculator-container {
+     width: 90%;
+     max-width: 320px;
+     margin: 50px auto;
+     padding: 20px;
+ }
+
+ .display {
+   font-size: 1.8rem;
+   padding: 18px;
+ }
+
+ .btn {
+   padding: 18px;
+   font-size: 1.1rem;
+ }
+
+ /* TABLET VEIW */
+ @media (min-wdth: 600px) {
+   .calculator-container {
+      max-width: 420px;
+      padding: 25px;
+   }
+
+   .display {
+      font-size: 2.2rem ;
+      padding: 22px ;
+   }
+
+   .btn {
+      padding: 22px; ;
+      font-size: 1.3rem;
+   }
+ }
+
+ /* ==== DESKTOP  VEIW ==== */
+ @media (min-wdth: 900px) {
+   .calculator-container {
+      max-width: 500px;
+      padding: 30px;
+   }
+
+   .display {
+      font-size: 2.5rem ;
+      padding: 25px ;
+   }
+
+   .btn {
+      padding: 22px; ;
+      font-size: 1.4rem;
+   }
+ }
